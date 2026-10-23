@@ -72,7 +72,7 @@ if __name__ == '__main__':
     # mc.set_fresh_mode(0)
     # mc.set_tool_serial_baud_rate(115200)
     # print(mc.get_tool_config())
-    stats = measure_time(mc.get_limit_switch_state)
+    stats = measure_time(mc.set_coords,[230,0,90,0],90)
 
 
     print("\n========= 统计结果 =========")
