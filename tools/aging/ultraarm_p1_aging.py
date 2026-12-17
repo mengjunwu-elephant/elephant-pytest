@@ -538,7 +538,7 @@ def get_current_time() -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="UltraArm P1 aging test (joint limits loop).")
-    parser.add_argument("--port", default="COM8", help="Serial port, e.g. COM11")
+    parser.add_argument("--port", default="COM10", help="Serial port, e.g. COM11")
     parser.add_argument("--baud", type=int, default=1_000_000, help="Baudrate")
     parser.add_argument("--speed", type=int, default=80, help="set_angles speed")
     parser.add_argument("--poll", type=float, default=0.2, help="Monitor poll interval seconds")
